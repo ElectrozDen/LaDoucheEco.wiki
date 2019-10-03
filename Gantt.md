@@ -1,1 +1,1 @@
-![Gantt](https://github.com/ElectrozDen/LaDoucheEco/blob/master/GANTT.PNG)
+![Gantt](https://github.com/ElectrozDen/LaDoucheEco/blob/master/ressources/GANTT.PNG)

@@ -1,3 +1,5 @@
-# LaDoucheEco
+<h1 align="center">La Douche Eco
+</h1>
 
+<img src="https://github.com/ElectrozDen/LaDoucheEco/blob/master/ressources/LaDoucheEco.png" width=600/>
 

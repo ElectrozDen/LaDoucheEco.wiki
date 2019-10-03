@@ -4,7 +4,7 @@ David prend une douche. Grâce à l'écran sur ***LaDoucheEco***, il peut suivre
 
 # Scénario 2
 
-David prend une douche. Grâce à ***LaDoucheEco***, la couleur des lumières changent en fonction de sa consommation. S'il consomme trop, les couleurs virent au rouge si sa consommation est trop élevée (en fonction du débit de l'eau et la température), et au contraire au vert s'il est exemplaire.
+David prend une douche. Grâce à ***LaDoucheEco***, la couleur des lumières changent en fonction de sa consommation. S'il consomme trop, les couleurs virent au rouge (en fonction du débit de l'eau et la température), et au contraire au vert s'il est exemplaire. Ces couleurs sont paramétrables sur l'application.
 
 # Scénario 3
 
@@ -12,4 +12,4 @@ David prend sa douche. Il écoute de la musique pendant celle-ci. Grâce à ***L
 
 # Scénario 4
 
-David a fini de prendre sa douche. Il se connecte sur son téléphone pour voir l'évolution de sa consommation par rapport aux derniers jours.
+David a fini de prendre sa douche. Il se connecte sur son téléphone pour voir l'évolution de sa consommation par rapport aux derniers jours. Il peut ainsi tenter d'économiser un peu d'argent en réduisant sa consommation d'eau.

@@ -3,4 +3,4 @@
 - Test des lumières Philips Hue
 
 # Sprint 2
-- Création de l'objet sur **SolidWorks**
+- Choix des matériaux

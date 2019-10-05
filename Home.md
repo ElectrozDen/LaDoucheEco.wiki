@@ -10,7 +10,17 @@
 
 Elle permet aussi de contrôler les musiques sur un appareil en Bluetooth avec trois boutons.
 
-## Scénarios
+## Membres
 
-Les scénarios se situent sur la page suivante: 
-https://github.com/ElectrozDen/LaDoucheEco/wiki/Sc%C3%A9narios
+**Nespoulous François**
+
+**Bachwa Kienan**
+
+**Roquet-Dolomanova Denys**
+
+## Wiki
+* [Scénarios](https://github.com/ElectrozDen/LaDoucheEco/wiki/Sc%C3%A9narios)
+* [Architecture](https://github.com/ElectrozDen/LaDoucheEco/wiki/Architecture)
+* [Sprints](https://github.com/ElectrozDen/LaDoucheEco/wiki/Gantt)
+	* [Objectifs](https://github.com/ElectrozDen/LaDoucheEco/wiki/Objectifs-Sprints)
+	* [Gantt](https://github.com/ElectrozDen/LaDoucheEco/wiki/Gantt)

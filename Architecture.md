@@ -18,5 +18,9 @@
 
 ![](https://github.com/ElectrozDen/LaDoucheEco/blob/master/ressources/logicielle.png)
 
+# Diagramme de composants
+
+![](https://github.com/ElectrozDen/LaDoucheEco/blob/master/ressources/composants.png)
+
 
 

@@ -13,3 +13,11 @@ David prend sa douche. Il écoute de la musique pendant celle-ci. Grâce à ***L
 ## Scénario 4 - Bilan
 
 David a fini de prendre sa douche. Il se connecte sur son téléphone pour voir l'évolution de sa consommation par rapport aux derniers jours. Il peut ainsi tenter d'économiser un peu d'argent en réduisant sa consommation d'eau.
+
+## Scénario 5 - Google Sheet
+
+David voudrait voir toutes les douches qu'il a effectuées de façon détaillée et simple. L'objet peut se connecter au compte google de David pour y stocker dans le drive un tableau listant les douches effectuées. Il suffit à David d'utiliser n'importe quel appareil pour se connecter à Google Drive et voir le tableau.
+
+## Scénario 6 - Google Fit
+
+David veut prendre sa douche après une dure journée d'exercices. L'objet connecté à Google Fit récupère l'ensemble des exercices effectués durant la journée pour afficher sur l'écran la température et le temps idéaux. Une fois la douche effectuée, l'activité est enregistrée sur Google Fit
